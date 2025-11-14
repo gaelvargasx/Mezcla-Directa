@@ -1,0 +1,10 @@
+C:\Users\nel04\Documents\ProgramacionAragon2025\MezclaDirecta\MezclaDirecta\bin\Debug\MezclaDirecta.exe.config
+C:\Users\nel04\Documents\ProgramacionAragon2025\MezclaDirecta\MezclaDirecta\bin\Debug\MezclaDirecta.exe
+C:\Users\nel04\Documents\ProgramacionAragon2025\MezclaDirecta\MezclaDirecta\bin\Debug\MezclaDirecta.pdb
+C:\Users\nel04\Documents\ProgramacionAragon2025\MezclaDirecta\MezclaDirecta\obj\Debug\MezclaDirecta.csproj.AssemblyReference.cache
+C:\Users\nel04\Documents\ProgramacionAragon2025\MezclaDirecta\MezclaDirecta\obj\Debug\MezclaDirecta.Form1.resources
+C:\Users\nel04\Documents\ProgramacionAragon2025\MezclaDirecta\MezclaDirecta\obj\Debug\MezclaDirecta.Properties.Resources.resources
+C:\Users\nel04\Documents\ProgramacionAragon2025\MezclaDirecta\MezclaDirecta\obj\Debug\MezclaDirecta.csproj.GenerateResource.cache
+C:\Users\nel04\Documents\ProgramacionAragon2025\MezclaDirecta\MezclaDirecta\obj\Debug\MezclaDirecta.csproj.CoreCompileInputs.cache
+C:\Users\nel04\Documents\ProgramacionAragon2025\MezclaDirecta\MezclaDirecta\obj\Debug\MezclaDirecta.exe
+C:\Users\nel04\Documents\ProgramacionAragon2025\MezclaDirecta\MezclaDirecta\obj\Debug\MezclaDirecta.pdb
